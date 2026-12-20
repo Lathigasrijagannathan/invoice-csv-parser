@@ -1,0 +1,44 @@
+2026-12-20 11:58:07,493 - INFO - Parsing completed. Valid records: 4
+2026-12-20 12:23:49,006 - ERROR - Input file not found: C:\Users\Admin\Downloads\parvse-voice.csv-20261220T062551Z-1-001\parvse-voice.csv\input-files\practice-data.csv
+2026-12-20 12:32:37,652 - ERROR - Line 2: time data '01-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 12:32:37,652 - ERROR - Line 3: time data '02-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 12:32:37,652 - ERROR - Line 4: time data '03-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 12:32:37,652 - ERROR - Line 5: time data '04-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 12:32:37,652 - ERROR - Line 6: time data '05-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 12:32:37,652 - ERROR - File processing failed: [Errno 13] Permission denied: 'C:\\Users\\Admin\\Downloads\\parvse-voice.csv-20261220T062551Z-1-001\\parvse-voice.csv\\processed-invoices.csv'
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\parvse-voice.csv-20261220T062551Z-1-001\parvse-voice.csv\src\invoice_parser.py", line 101, in main
+    with open(OUTPUT_FILE, "w", newline="", encoding="utf-8") as file:
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Admin\\Downloads\\parvse-voice.csv-20261220T062551Z-1-001\\parvse-voice.csv\\processed-invoices.csv'
+2026-12-20 13:15:24,442 - ERROR - Line 2: time data '01-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:15:24,442 - ERROR - Line 3: time data '02-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:15:24,442 - ERROR - Line 4: time data '03-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:15:24,442 - ERROR - Line 5: time data '04-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:15:24,442 - ERROR - Line 6: time data '05-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:15:24,442 - ERROR - File processing failed: [Errno 13] Permission denied: 'C:\\Users\\Admin\\Downloads\\parvse-voice.csv-20261220T062551Z-1-001\\parvse-voice.csv\\processed-invoices.csv'
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\parvse-voice.csv-20261220T062551Z-1-001\parvse-voice.csv\src\invoice_parser.py", line 101, in main
+    with open(OUTPUT_FILE, "w", newline="", encoding="utf-8") as file:
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Admin\\Downloads\\parvse-voice.csv-20261220T062551Z-1-001\\parvse-voice.csv\\processed-invoices.csv'
+2026-12-20 13:16:43,961 - ERROR - Line 2: time data '01-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:16:43,961 - ERROR - Line 3: time data '02-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:16:43,963 - ERROR - Line 4: time data '03-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:16:43,963 - ERROR - Line 5: time data '04-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:16:43,963 - ERROR - Line 6: time data '05-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:16:43,963 - INFO - Parsing completed. Valid records: 0
+2026-12-20 13:22:32,642 - ERROR - Line 2: time data '01-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:22:32,644 - ERROR - Line 3: time data '02-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:22:32,644 - ERROR - Line 4: time data '03-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:22:32,644 - ERROR - Line 5: time data '04-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:22:32,644 - ERROR - Line 6: time data '05-01-2026' does not match format '%Y-%m-%d'
+2026-12-20 13:22:32,644 - INFO - Parsing completed. Valid records: 0
+2026-12-20 13:28:31,137 - ERROR - Line 2: time data '01-01-2026' does not match format '%d-%m=%Y'
+2026-12-20 13:28:31,137 - ERROR - Line 3: time data '02-01-2026' does not match format '%d-%m=%Y'
+2026-12-20 13:28:31,137 - ERROR - Line 4: time data '03-01-2026' does not match format '%d-%m=%Y'
+2026-12-20 13:28:31,137 - ERROR - Line 5: time data '04-01-2026' does not match format '%d-%m=%Y'
+2026-12-20 13:28:31,137 - ERROR - Line 6: time data '05-01-2026' does not match format '%d-%m=%Y'
+2026-12-20 13:28:31,137 - INFO - Parsing completed. Valid records: 0
+2026-12-20 13:32:05,543 - ERROR - Line 6: Quantity must be positive
+2026-12-20 13:32:05,543 - INFO - Parsing completed. Valid records: 4
+2026-12-20 13:38:39,779 - ERROR - Line 6: time data '' does not match format '%d-%m-%Y'
+2026-12-20 13:38:39,779 - INFO - Parsing completed. Valid records: 4
