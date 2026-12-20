@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+invoice_id,INVOICE-0001,"Synthetic identifier,preserve as text"
+Date,2026-01-01,ISO date format(yyyy-mm-dd)
+Quantity,7,Quantity;interger value
+unit_price,115,Unit price;numeric value
+tax_rate,15,Tax rate;percentage value

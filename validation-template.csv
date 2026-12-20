@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All valid rows should be parsed successfully,4 valid records passed successfully,PASS,Parser.log-valid records:4
+T02,Missing or empty input,program sholud handle missing or empty input and log an error,program displayed input file not found and logged an error,PASS,Parser.log-input file not found:practice-data.csv
+T03,constraint violation,program should reject invalid data and log an error,Invalid quantity 0 was rejected.four valid records were processed,PASS,Parser.log-quantity must be positive
